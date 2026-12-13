@@ -1,8 +1,17 @@
 {
-  "versionCode": 1,
-  "versionName": "0.1.0",
+  "versionCode": 2,
+  "versionName": "0.1.1",
   "minVersionCode": 1,
   "apkUrl": "https://github.com/caldinho06/marvx-releases/releases/download/v0.1.1/marvx-player-0.1.1.apk",
   "sha256": "3656FF62A2344E30A681F258BFBA154D65BC7F81F64E854764FD91EF523B2C11",
-  "notes": "Atualização."
+  "notes": "🚀 MarvX Player — Nova atualização (0.1.1)
+
+Confira as novidades e melhorias desta versão:
+
+✨ Novidades
+- Adição de novos idiomas ao aplicativo.
+- Novo indicador de carregamento durante o download das listas.
+- Melhorias no processo de download de listas, reduzindo a demora em alguns provedores.
+- Adicionada a opção de voltar ao tempo real em Canais ao vivo, permitindo retornar à transmissão atual após pausar a programação.
+- Melhorias gerais de estabilidade e desempenho."
 }
