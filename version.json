@@ -1,8 +1,8 @@
 {
-  "versionCode": 2,
-  "versionName": "0.1.1",
-  "minVersionCode": 1,
-  "apkUrl": "https://github.com/caldinho06/marvx-releases/releases/download/v0.1.1/marvx-player-0.1.1.apk",
-  "sha256": "3656FF62A2344E30A681F258BFBA154D65BC7F81F64E854764FD91EF523B2C11",
-  "notes": "Correções e melhorias"
+  "versionCode": 3,
+  "versionName": "0.1.2",
+  "minVersionCode": 3,
+  "apkUrl": "https://github.com/caldinho06/marvx-releases/releases/download/v0.1.2/marvx-player-0.1.2.apk",
+  "sha256": "4c2f2faef3c5dff6e36b9d733addf46200f47a76f108280eeac1613a61e960f9",
+  "notes": "New Icon"
 }
